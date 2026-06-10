@@ -1,0 +1,16 @@
+[
+  {"id":1,"nm":"New Manila International Airport","tp":"airport","loc":"Bulacan","st":"Development","pc":18,"s0":"2021","s1":"2027","dv":"San Miguel Corp","cx":"$14.8B","su":"https://www.smc.com.ph/infrastructure/airport.html","lat":14.95,"lng":120.98},
+  {"id":2,"nm":"Clark International Airport Expansion","tp":"airport","loc":"Pampanga","st":"Development","pc":52,"s0":"2022","s1":"2026","dv":"BCDA / GMR-Megawide","cx":"$450M","su":"https://www.clark.com.ph/clark-international-airport","lat":15.18,"lng":120.56},
+  {"id":3,"nm":"Metro Manila Subway","tp":"transport","loc":"Metro Manila","st":"Development","pc":34,"s0":"2019","s1":"2028","dv":"DOTR / JICA","cx":"$6.9B","su":"https://mmsubway.dotr.gov.ph","lat":14.58,"lng":121.02},
+  {"id":4,"nm":"LRT-1 Cavite Extension","tp":"transport","loc":"Cavite","st":"Development","pc":71,"s0":"2019","s1":"2026","dv":"LRMC","cx":"$1.2B","su":"https://lrmc.com.ph/lrt-1-cavite-extension-project","lat":14.47,"lng":120.98},
+  {"id":5,"nm":"Batangas Industrial Corridor","tp":"industrial","loc":"Batangas","st":"Operational","pc":0,"s0":"2010","s1":"Ongoing","dv":"PEZA / Various","cx":"$2.1B","su":"https://www.peza.gov.ph","lat":13.78,"lng":121.05},
+  {"id":6,"nm":"New Clark City","tp":"estate","loc":"Pampanga","st":"Development","pc":22,"s0":"2018","s1":"2035","dv":"BCDA","cx":"$3.5B","su":"https://newclarkcity.com.ph","lat":15.35,"lng":120.68},
+  {"id":7,"nm":"Iloilo Business Park","tp":"estate","loc":"Iloilo","st":"Operational","pc":0,"s0":"2012","s1":"Ongoing","dv":"Megaworld","cx":"$1.0B","su":"https://megaworldcorp.com/properties/iloilo-business-park","lat":10.73,"lng":122.55},
+  {"id":8,"nm":"ACEN Offshore Wind Ilocos Norte","tp":"power","loc":"Ilocos Norte","st":"Pre-Development","pc":0,"s0":"est 2024","s1":"2028","dv":"ACEN","cx":"$1.8B","su":"https://acenrenewables.com/our-projects","lat":18.20,"lng":120.55},
+  {"id":9,"nm":"Mindanao Railway Phase 1","tp":"transport","loc":"Mindanao","st":"Development","pc":41,"s0":"2021","s1":"2027","dv":"DOTR","cx":"$2.3B","su":"https://www.dotr.gov.ph","lat":7.10,"lng":125.00},
+  {"id":10,"nm":"Cebu-Cordova Link Expressway","tp":"infrastructure","loc":"Cebu","st":"Operational","pc":0,"s0":"2018","s1":"2022","dv":"MPTC","cx":"$810M","su":"https://cclex.com.ph","lat":10.29,"lng":123.91},
+  {"id":11,"nm":"Samal Island Davao City Bridge","tp":"infrastructure","loc":"Davao","st":"Development","pc":29,"s0":"2023","s1":"2028","dv":"DPWH","cx":"$620M","su":"https://www.dpwh.gov.ph","lat":7.07,"lng":125.65},
+  {"id":12,"nm":"Solar Philippines Nueva Ecija","tp":"power","loc":"Nueva Ecija","st":"Operational","pc":0,"s0":"2021","s1":"2023","dv":"Solar Philippines","cx":"$200M","su":"https://www.solarphilippines.com/projects","lat":15.58,"lng":121.08},
+  {"id":13,"nm":"PNR South Long Haul","tp":"transport","loc":"Laguna / Bicol","st":"Pre-Development","pc":0,"s0":"est 2026","s1":"2030","dv":"DOTR / JICA","cx":"$5.5B","su":"https://www.dotr.gov.ph","lat":13.80,"lng":121.40},
+  {"id":14,"nm":"Aurora Pacific Economic Zone","tp":"industrial","loc":"Aurora","st":"Pre-Development","pc":0,"s0":"est 2025","s1":"TBD","dv":"APECO","cx":"$1.2B","su":"https://apeco.gov.ph","lat":15.95,"lng":121.65}
+]
